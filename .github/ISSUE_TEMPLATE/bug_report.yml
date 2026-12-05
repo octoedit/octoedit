@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in OctoEdit does not work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a problem. Please check the open issues first; it may already be known.
+  - type: input
+    id: version
+    attributes:
+      label: OctoEdit version
+      description: Shown in About OctoEdit
+      placeholder: 1.0.1
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      description: OctoEdit runs on 64-bit Windows 10 version 1809 or later and on macOS 14.4 or later on Apple Silicon.
+      options:
+        - Windows 10
+        - Windows 11
+        - macOS 14
+        - macOS 15
+        - macOS 26 or newer
+        - Other (name it in the description)
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package variant
+      description: On Windows, the smaller package with the HTML preview add-on counts as with HTML preview.
+      options:
+        - With HTML preview
+        - Without HTML preview
+        - Not sure
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a file ...
+        2. ...
+        3. ...
+  - type: textarea
+    id: log
+    attributes:
+      label: Diagnostics log
+      description: Lines from around the time of the problem. This issue is public, so remove anything you would rather not share, such as file names. The log location is given in the README.
+      render: text
