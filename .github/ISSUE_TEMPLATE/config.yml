@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://docs.octoedit.com
+    about: The user guide, the plugin pages and the plugin API reference.
+  - name: Report a bug without a GitHub account
+    url: https://octoedit.com/report-a-bug
+    about: The same report, sent through a form on the website.
