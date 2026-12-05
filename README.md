@@ -28,6 +28,10 @@ Paste the lines from around the time of the problem into the report. Issues are 
 
 Open a new issue with the **Feature request** form and describe what you are trying to do. Ideas for new plugins can also be sent through https://octoedit.com/suggest-a-plugin.
 
+## Writing plugins
+
+Sample plugins and starter templates, in C++ and in Python, are in [octoedit/plugin-samples](https://github.com/octoedit/plugin-samples). The Plugin SDK itself ships inside every OctoEdit package, and the plugin documentation is at https://docs.octoedit.com/develop/writing-a-plugin/.
+
 ## Security problems
 
 Please do not report a security problem in a public issue. Write to hello@octoedit.com instead.
